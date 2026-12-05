@@ -6,7 +6,9 @@ Guardia is a stablecoin payment workflow for small and medium-sized businesses o
 
 **Invoice in. Verified payment out.**
 
-[Explore the deployed PolicyVault on Arbiscan](https://arbiscan.io/address/0x268549AdcC3c602045e01454D0399a0E34d39c39)
+**Live dashboard (demo mode, simulated data):** [guardia-eta.vercel.app](https://guardia-eta.vercel.app) · **Contract:** [PolicyVault on Arbiscan](https://arbiscan.io/address/0x268549AdcC3c602045e01454D0399a0E34d39c39)
+
+Built in 12 hours at HackaTwin (onchain LATAM hackathon, Digital House, Buenos Aires, Nov 7 2026). The dashboard copy is in Spanish because the pilot users are Argentine SMBs.
 
 ## Why Guardia
 
@@ -157,3 +159,9 @@ The dashboard can use these endpoints directly. The frontend is built with Next.
 **Blockchain routing:** Twin stablecoins and Curve liquidity pools
 
 Guardia combines AI-assisted operations with deterministic contract-level safeguards to make cross-border supplier payments easier to orchestrate, inspect, and control.
+
+## Team
+
+Built by Minerva University students Altair Adilkhan ([@altair-wq](https://github.com/altair-wq)), Hammon Vieira Dutra and Litong Wu.
+
+Altair coordinated the build: the dashboard UI was designed in Figma, and the contract, agent and web modules were built by coding agents, each working from a written spec in [`prompts/`](prompts/) against the shared interfaces in [`SHARED_CONTRACTS.md`](SHARED_CONTRACTS.md). That is why many commits are authored by an agent.
