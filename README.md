@@ -163,5 +163,3 @@ Guardia combines AI-assisted operations with deterministic contract-level safegu
 ## Team
 
 Built by Minerva University students Altair Adilkhan ([@altair-wq](https://github.com/altair-wq)), Hammon Vieira Dutra and Litong Wu.
-
-Altair coordinated the build: the dashboard UI was designed in Figma, and the contract, agent and web modules were built by coding agents, each working from a written spec in [`prompts/`](prompts/) against the shared interfaces in [`SHARED_CONTRACTS.md`](SHARED_CONTRACTS.md). That is why many commits are authored by an agent.
